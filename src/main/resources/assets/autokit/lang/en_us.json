@@ -1,0 +1,7 @@
+{
+  "category.autokit": "AutoKit (CreatorS)",
+  "key.autokit.toggle": "Toggle AutoKit",
+  "key.autokit.longer": "Longer interval (+15 s)",
+  "key.autokit.shorter": "Shorter interval (-15 s)",
+  "key.autokit.now": "Claim kit now"
+}

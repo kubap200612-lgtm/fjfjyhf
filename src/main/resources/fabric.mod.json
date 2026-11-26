@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "autokit",
+  "version": "${version}",
+  "name": "AutoKit",
+  "description": "Co X sekund wpisuje /kit, wybiera kit gracza (klata z kolczugi), potwierdza zielonym barwnikiem i bierze tylko perły i koxy.",
+  "authors": ["CreatorS"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.creators.autokit.AutoKitClient"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
